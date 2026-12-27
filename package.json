@@ -47,7 +47,7 @@
   },
   "devDependencies": {
     "@commitlint/cli": "^20.5.3",
-    "@commitlint/config-conventional": "^20.5.3",
+    "@commitlint/config-conventional": "^21.0.0",
     "@commitlint/prompt-cli": "^20.5.3",
     "@ogs-gmbh/oxlint-presets": "^1.1.0",
     "@ogs-gmbh/rolldown-plugin-assets": "^1.0.1",
