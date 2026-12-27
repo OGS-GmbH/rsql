@@ -46,7 +46,7 @@
     "prepare": "husky"
   },
   "devDependencies": {
-    "@commitlint/cli": "^20.5.3",
+    "@commitlint/cli": "^21.0.0",
     "@commitlint/config-conventional": "^20.5.3",
     "@commitlint/prompt-cli": "^20.5.3",
     "@ogs-gmbh/oxlint-presets": "^1.1.0",
