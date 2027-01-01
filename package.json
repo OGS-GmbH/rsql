@@ -52,7 +52,7 @@
     "@ogs-gmbh/oxlint-presets": "^1.1.0",
     "@ogs-gmbh/rolldown-plugin-assets": "^1.0.1",
     "@ogs-gmbh/rolldown-plugin-package-json": "^1.1.0",
-    "@vitest/coverage-v8": "^4.1.11",
+    "@vitest/coverage-v8": "^5.0.0",
     "husky": "^9.1.7",
     "lint-staged": "^15.5.2",
     "oxfmt": "^0.44.0",
